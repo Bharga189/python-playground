@@ -1,0 +1,17 @@
+flowchart TD
+    A[Python List] --> B[np.array conversion]
+    B --> C[NumPy ndarray]
+    C --> D{Memory Layout}
+    D --><|message|>C-contiguous| E[Row-major order]
+    D -->|F-contiguous| F[Column-major order]
+    C --> G[View/Slice]
+    C --> H[Copy]
+    G --> I[Shares Memory]
+    H --> J[Independent Memory]
+    C --> K[Operations]
+    K --> L[Element-wise]
+    K --> M[Reductions]
+    K --> N[Broadcasting]
+    L --> O[Result Array]
+    M --> O
+    N --> O

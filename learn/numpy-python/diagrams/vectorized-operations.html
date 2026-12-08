@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>NumPy Vectorized Operations</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 800px; margin: 20px; }
+        .flow-step { background: #f0f8ff; padding: 10px; margin: 5px 0; border-radius: 5px; }
+        .legend { background: #e8e8e8; padding: 10px; margin: 20px 0; border-radius: 5px; }
+        .node { display: inline-block; background: #4a90e2; color: white; padding: 5px 10px; margin: 2px; border-radius: 4px; }
+        .edge { color: #666; font-family: serif; margin: 0 5px; }
+        @media (prefers-reduced-motion: reduce) * { transition: none; }
+    </style>
+</head>
+<body>
+    <h1>NumPy Vectorized Operations Flow</h1>
+    
+    <div class="legend">
+        <span class="node">Input</span> <span class="edge">→</span>
+        <span class="node">Convert</span> <span class="edge">→</span>
+        <span class="node">Reshape</span> <span class="edge">→</span>
+        <span class="node">Broadcast</span> <span class="edge">→</span>
+        <span class="node">Compute</span> <span class="edge">→</span>
+        <span class="node">Output</span>
+    </div>
+    
+    <div class="flow-step">
+        <span class="node">Python List</span> → <span class="node">np.array()</span> → 
+        <span class="node">Reshape/Transpose</span> → <span class="node">Broadcast</span> → 
+        <span class="node">Vectorized Op</span> → <span class="node">Result</span>
+    </div>
+    
+    <p>Steps:</p>
+    <ol>
+        <li>Convert input data to NumPy array with appropriate dtype</li>
+        <li>Reshape or transpose as needed for broadcasting</li>
+        <li>Apply broadcasting rules to align shapes</li>
+        <li>Perform element-wise or reduction operation</li>
+        <li>Return result array</li>
+    </ol>
+    
+    <p>Key rules:</p>
+    <ul>
+        <li>Operate on entire arrays without explicit Python loops</li>
+        <li>Broadcasting aligns shapes from the rightmost dimension</li>
+        <li>Result shape follows broadcasting rules</li>
+        <li>Typically 10-100x faster than equivalent Python loops</li>
+    </ul>
+</body>
+</html>

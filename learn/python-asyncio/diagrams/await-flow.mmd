@@ -1,0 +1,6 @@
+flowchart LR
+  A["Coroutine runs<br/>your code"] -->|"await on I/O"| B["Suspend the task<br/>save the resume point"]
+  B -->|"register file descriptor"| C["Event loop<br/>one thread"]
+  C -->|"poll"| D["OS poller<br/>epoll / kqueue / IOCP"]
+  D -->|"I/O ready"| E["Ready queue<br/>task is runnable"]
+  E -->|"resume at the await"| A

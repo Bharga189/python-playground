@@ -1,0 +1,5 @@
+flowchart LR
+  A["Python str<br/>Unicode code points"] -->|"encode('utf-8')"| B["UTF-8 encoder<br/>1 to 4 bytes per code point"]
+  B -->|"write / send"| C["bytes<br/>disk, network, socket"]
+  C -->|"read"| D["UTF-8 decoder<br/>errors: strict / replace"]
+  D -->|"str restored"| A

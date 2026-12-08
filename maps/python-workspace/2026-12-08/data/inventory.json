@@ -1,0 +1,901 @@
+{
+  "root": "D:/python-workspace",
+  "generated_at_utc": "2026-12-08T08:46:10Z",
+  "totals": {
+    "files": 124,
+    "text_files": 124,
+    "text_lines": 8102,
+    "bytes": 355626,
+    "directories": 49
+  },
+  "by_extension": [
+    {
+      "ext": ".py",
+      "files": 77
+    },
+    {
+      "ext": ".md",
+      "files": 39
+    },
+    {
+      "ext": ".html",
+      "files": 3
+    },
+    {
+      "ext": ".mmd",
+      "files": 3
+    },
+    {
+      "ext": ".yml",
+      "files": 1
+    },
+    {
+      "ext": ".txt",
+      "files": 1
+    }
+  ],
+  "areas": [
+    {
+      "area": "learn",
+      "files": 98,
+      "lines": 5022,
+      "bytes": 198088
+    },
+    {
+      "area": "briefings",
+      "files": 15,
+      "lines": 1096,
+      "bytes": 69904
+    },
+    {
+      "area": ".agents",
+      "files": 7,
+      "lines": 1300,
+      "bytes": 56828
+    },
+    {
+      "area": "scripts",
+      "files": 2,
+      "lines": 575,
+      "bytes": 23139
+    },
+    {
+      "area": "(root)",
+      "files": 1,
+      "lines": 87,
+      "bytes": 7302
+    },
+    {
+      "area": ".github",
+      "files": 1,
+      "lines": 22,
+      "bytes": 365
+    }
+  ],
+  "entrypoints_found": [
+    "README.md",
+    ".github/workflows/ (CI workflows)",
+    ".agents/skills/ (agent skills)"
+  ],
+  "skills": [
+    ".agents/skills/repo-animation/SKILL.md",
+    ".agents/skills/topic-briefing/SKILL.md",
+    ".agents/skills/topic-learning/SKILL.md"
+  ],
+  "diagrams": [
+    "learn/python-asyncio/diagrams/await-flow.html",
+    "learn/python-asyncio/diagrams/await-flow.mmd",
+    "learn/python-functions-classes/diagrams/method-call-flow.html",
+    "learn/python-functions-classes/diagrams/method-call-flow.mmd",
+    "learn/python-strings/diagrams/encode-decode.html",
+    "learn/python-strings/diagrams/encode-decode.mmd"
+  ],
+  "largest_text_files": [
+    {
+      "path": "scripts/check.py",
+      "lines": 362,
+      "bytes": 15281
+    },
+    {
+      "path": ".agents/skills/repo-animation/references/map-templates.md",
+      "lines": 327,
+      "bytes": 12522
+    },
+    {
+      "path": ".agents/skills/repo-animation/scripts/scan_repo.py",
+      "lines": 232,
+      "bytes": 8754
+    },
+    {
+      "path": "scripts/check_links.py",
+      "lines": 213,
+      "bytes": 7858
+    },
+    {
+      "path": ".agents/skills/topic-learning/references/diagram-templates.md",
+      "lines": 206,
+      "bytes": 8355
+    },
+    {
+      "path": "briefings/fastapi/2026-12-08/examples/03_dependency_concurrency.py",
+      "lines": 174,
+      "bytes": 5350
+    },
+    {
+      "path": ".agents/skills/topic-briefing/SKILL.md",
+      "lines": 153,
+      "bytes": 8413
+    },
+    {
+      "path": "learn/python-asyncio/diagrams/await-flow.html",
+      "lines": 147,
+      "bytes": 6816
+    },
+    {
+      "path": "learn/python-functions-classes/diagrams/method-call-flow.html",
+      "lines": 147,
+      "bytes": 6909
+    },
+    {
+      "path": "learn/python-strings/diagrams/encode-decode.html",
+      "lines": 147,
+      "bytes": 6774
+    }
+  ],
+  "skipped_directories": [
+    ".agents/skills/repo-animation/scripts/__pycache__",
+    ".github/modernize/.runtime",
+    ".venv",
+    "briefings/fastapi/2026-12-08/venv",
+    "learn/python-strings/02-advanced/examples/__pycache__",
+    "learn/python-strings/03-real-time-usage/examples/__pycache__",
+    "maps",
+    "scripts/__pycache__"
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "ext": ".md",
+      "bytes": 7302,
+      "lines": 87
+    },
+    {
+      "path": ".agents/skills/repo-animation/SKILL.md",
+      "ext": ".md",
+      "bytes": 7576,
+      "lines": 109
+    },
+    {
+      "path": ".agents/skills/repo-animation/references/map-templates.md",
+      "ext": ".md",
+      "bytes": 12522,
+      "lines": 327
+    },
+    {
+      "path": ".agents/skills/repo-animation/scripts/scan_repo.py",
+      "ext": ".py",
+      "bytes": 8754,
+      "lines": 232
+    },
+    {
+      "path": ".agents/skills/topic-briefing/SKILL.md",
+      "ext": ".md",
+      "bytes": 8413,
+      "lines": 153
+    },
+    {
+      "path": ".agents/skills/topic-briefing/references/briefing-templates.md",
+      "ext": ".md",
+      "bytes": 4199,
+      "lines": 140
+    },
+    {
+      "path": ".agents/skills/topic-learning/SKILL.md",
+      "ext": ".md",
+      "bytes": 7009,
+      "lines": 133
+    },
+    {
+      "path": ".agents/skills/topic-learning/references/diagram-templates.md",
+      "ext": ".md",
+      "bytes": 8355,
+      "lines": 206
+    },
+    {
+      "path": ".github/workflows/check.yml",
+      "ext": ".yml",
+      "bytes": 365,
+      "lines": 22
+    },
+    {
+      "path": "briefings/fastapi/2026-12-08/BRIEFING.md",
+      "ext": ".md",
+      "bytes": 8363,
+      "lines": 77
+    },
+    {
+      "path": "briefings/fastapi/2026-12-08/COMPARISON.md",
+      "ext": ".md",
+      "bytes": 6189,
+      "lines": 44
+    },
+    {
+      "path": "briefings/fastapi/2026-12-08/SCENARIOS.md",
+      "ext": ".md",
+      "bytes": 9316,
+      "lines": 143
+    },
+    {
+      "path": "briefings/fastapi/2026-12-08/SOURCES.md",
+      "ext": ".md",
+      "bytes": 4627,
+      "lines": 34
+    },
+    {
+      "path": "briefings/fastapi/2026-12-08/requirements.txt",
+      "ext": ".txt",
+      "bytes": 72,
+      "lines": 4
+    },
+    {
+      "path": "briefings/fastapi/2026-12-08/examples/01_body_limits.py",
+      "ext": ".py",
+      "bytes": 1907,
+      "lines": 62
+    },
+    {
+      "path": "briefings/fastapi/2026-12-08/examples/02_form_limits.py",
+      "ext": ".py",
+      "bytes": 1715,
+      "lines": 54
+    },
+    {
+      "path": "briefings/fastapi/2026-12-08/examples/03_dependency_concurrency.py",
+      "ext": ".py",
+      "bytes": 5350,
+      "lines": 174
+    },
+    {
+      "path": "briefings/python/2026-12-08/BRIEFING.md",
+      "ext": ".md",
+      "bytes": 7975,
+      "lines": 71
+    },
+    {
+      "path": "briefings/python/2026-12-08/COMPARISON.md",
+      "ext": ".md",
+      "bytes": 6458,
+      "lines": 45
+    },
+    {
+      "path": "briefings/python/2026-12-08/SCENARIOS.md",
+      "ext": ".md",
+      "bytes": 8154,
+      "lines": 144
+    },
+    {
+      "path": "briefings/python/2026-12-08/SOURCES.md",
+      "ext": ".md",
+      "bytes": 2505,
+      "lines": 25
+    },
+    {
+      "path": "briefings/python/2026-12-08/examples/01_utf8_default.py",
+      "ext": ".py",
+      "bytes": 2570,
+      "lines": 75
+    },
+    {
+      "path": "briefings/python/2026-12-08/examples/02_opt_out_inheritance.py",
+      "ext": ".py",
+      "bytes": 3010,
+      "lines": 87
+    },
+    {
+      "path": "briefings/python/2026-12-08/examples/03_audit_implicit_io.py",
+      "ext": ".py",
+      "bytes": 1693,
+      "lines": 57
+    },
+    {
+      "path": "learn/python-asyncio/PROS_CONS.md",
+      "ext": ".md",
+      "bytes": 4982,
+      "lines": 61
+    },
+    {
+      "path": "learn/python-asyncio/README.md",
+      "ext": ".md",
+      "bytes": 3680,
+      "lines": 80
+    },
+    {
+      "path": "learn/python-asyncio/01-basic/README.md",
+      "ext": ".md",
+      "bytes": 3952,
+      "lines": 79
+    },
+    {
+      "path": "learn/python-asyncio/01-basic/examples/01_hello_coroutine.py",
+      "ext": ".py",
+      "bytes": 462,
+      "lines": 20
+    },
+    {
+      "path": "learn/python-asyncio/01-basic/examples/02_concurrent_gather.py",
+      "ext": ".py",
+      "bytes": 683,
+      "lines": 27
+    },
+    {
+      "path": "learn/python-asyncio/01-basic/examples/03_tasks.py",
+      "ext": ".py",
+      "bytes": 745,
+      "lines": 27
+    },
+    {
+      "path": "learn/python-asyncio/01-basic/examples/04_timeout_wait_for.py",
+      "ext": ".py",
+      "bytes": 501,
+      "lines": 24
+    },
+    {
+      "path": "learn/python-asyncio/01-basic/examples/05_async_generator.py",
+      "ext": ".py",
+      "bytes": 527,
+      "lines": 25
+    },
+    {
+      "path": "learn/python-asyncio/01-basic/examples/06_queue_producer_consumer.py",
+      "ext": ".py",
+      "bytes": 906,
+      "lines": 30
+    },
+    {
+      "path": "learn/python-asyncio/01-basic/exercises/README.md",
+      "ext": ".md",
+      "bytes": 1797,
+      "lines": 34
+    },
+    {
+      "path": "learn/python-asyncio/01-basic/solutions/01_gather.py",
+      "ext": ".py",
+      "bytes": 478,
+      "lines": 20
+    },
+    {
+      "path": "learn/python-asyncio/01-basic/solutions/02_timeout_retry.py",
+      "ext": ".py",
+      "bytes": 633,
+      "lines": 29
+    },
+    {
+      "path": "learn/python-asyncio/01-basic/solutions/03_squares.py",
+      "ext": ".py",
+      "bytes": 425,
+      "lines": 21
+    },
+    {
+      "path": "learn/python-asyncio/01-basic/solutions/04_queue_backpressure.py",
+      "ext": ".py",
+      "bytes": 744,
+      "lines": 35
+    },
+    {
+      "path": "learn/python-asyncio/02-advanced/README.md",
+      "ext": ".md",
+      "bytes": 4301,
+      "lines": 77
+    },
+    {
+      "path": "learn/python-asyncio/02-advanced/examples/01_semaphore_bounded.py",
+      "ext": ".py",
+      "bytes": 893,
+      "lines": 35
+    },
+    {
+      "path": "learn/python-asyncio/02-advanced/examples/02_taskgroup.py",
+      "ext": ".py",
+      "bytes": 895,
+      "lines": 35
+    },
+    {
+      "path": "learn/python-asyncio/02-advanced/examples/03_blocking_trap.py",
+      "ext": ".py",
+      "bytes": 1197,
+      "lines": 43
+    },
+    {
+      "path": "learn/python-asyncio/02-advanced/examples/04_async_context_manager.py",
+      "ext": ".py",
+      "bytes": 1209,
+      "lines": 52
+    },
+    {
+      "path": "learn/python-asyncio/02-advanced/examples/05_cancellation_shield.py",
+      "ext": ".py",
+      "bytes": 745,
+      "lines": 32
+    },
+    {
+      "path": "learn/python-asyncio/02-advanced/exercises/README.md",
+      "ext": ".md",
+      "bytes": 1534,
+      "lines": 34
+    },
+    {
+      "path": "learn/python-asyncio/02-advanced/solutions/01_bounded_concurrency.py",
+      "ext": ".py",
+      "bytes": 720,
+      "lines": 32
+    },
+    {
+      "path": "learn/python-asyncio/02-advanced/solutions/02_taskgroup_failure.py",
+      "ext": ".py",
+      "bytes": 761,
+      "lines": 29
+    },
+    {
+      "path": "learn/python-asyncio/02-advanced/solutions/03_unblock_loop.py",
+      "ext": ".py",
+      "bytes": 1131,
+      "lines": 47
+    },
+    {
+      "path": "learn/python-asyncio/03-real-time-usage/README.md",
+      "ext": ".md",
+      "bytes": 5326,
+      "lines": 87
+    },
+    {
+      "path": "learn/python-asyncio/03-real-time-usage/runbook.md",
+      "ext": ".md",
+      "bytes": 4585,
+      "lines": 106
+    },
+    {
+      "path": "learn/python-asyncio/03-real-time-usage/examples/01_resilient_client.py",
+      "ext": ".py",
+      "bytes": 2898,
+      "lines": 95
+    },
+    {
+      "path": "learn/python-asyncio/03-real-time-usage/examples/02_streaming_backpressure.py",
+      "ext": ".py",
+      "bytes": 1510,
+      "lines": 55
+    },
+    {
+      "path": "learn/python-asyncio/03-real-time-usage/examples/03_graceful_shutdown.py",
+      "ext": ".py",
+      "bytes": 1416,
+      "lines": 55
+    },
+    {
+      "path": "learn/python-asyncio/diagrams/await-flow.html",
+      "ext": ".html",
+      "bytes": 6816,
+      "lines": 147
+    },
+    {
+      "path": "learn/python-asyncio/diagrams/await-flow.mmd",
+      "ext": ".mmd",
+      "bytes": 333,
+      "lines": 6
+    },
+    {
+      "path": "learn/python-functions-classes/PROS_CONS.md",
+      "ext": ".md",
+      "bytes": 6617,
+      "lines": 74
+    },
+    {
+      "path": "learn/python-functions-classes/README.md",
+      "ext": ".md",
+      "bytes": 4449,
+      "lines": 88
+    },
+    {
+      "path": "learn/python-functions-classes/01-basic/README.md",
+      "ext": ".md",
+      "bytes": 4210,
+      "lines": 77
+    },
+    {
+      "path": "learn/python-functions-classes/01-basic/examples/01_functions.py",
+      "ext": ".py",
+      "bytes": 1104,
+      "lines": 43
+    },
+    {
+      "path": "learn/python-functions-classes/01-basic/examples/02_parameters.py",
+      "ext": ".py",
+      "bytes": 1563,
+      "lines": 57
+    },
+    {
+      "path": "learn/python-functions-classes/01-basic/examples/03_scope_and_mutation.py",
+      "ext": ".py",
+      "bytes": 1484,
+      "lines": 66
+    },
+    {
+      "path": "learn/python-functions-classes/01-basic/examples/04_methods_vs_functions.py",
+      "ext": ".py",
+      "bytes": 1344,
+      "lines": 41
+    },
+    {
+      "path": "learn/python-functions-classes/01-basic/examples/05_classes_and_instances.py",
+      "ext": ".py",
+      "bytes": 1748,
+      "lines": 58
+    },
+    {
+      "path": "learn/python-functions-classes/01-basic/examples/06_composition.py",
+      "ext": ".py",
+      "bytes": 1532,
+      "lines": 56
+    },
+    {
+      "path": "learn/python-functions-classes/01-basic/exercises/README.md",
+      "ext": ".md",
+      "bytes": 2020,
+      "lines": 42
+    },
+    {
+      "path": "learn/python-functions-classes/01-basic/solutions/01_describe.py",
+      "ext": ".py",
+      "bytes": 509,
+      "lines": 15
+    },
+    {
+      "path": "learn/python-functions-classes/01-basic/solutions/02_collect.py",
+      "ext": ".py",
+      "bytes": 537,
+      "lines": 22
+    },
+    {
+      "path": "learn/python-functions-classes/01-basic/solutions/03_bank_account.py",
+      "ext": ".py",
+      "bytes": 1362,
+      "lines": 49
+    },
+    {
+      "path": "learn/python-functions-classes/01-basic/solutions/04_book.py",
+      "ext": ".py",
+      "bytes": 1085,
+      "lines": 38
+    },
+    {
+      "path": "learn/python-functions-classes/02-advanced/README.md",
+      "ext": ".md",
+      "bytes": 5967,
+      "lines": 106
+    },
+    {
+      "path": "learn/python-functions-classes/02-advanced/examples/01_properties.py",
+      "ext": ".py",
+      "bytes": 1640,
+      "lines": 58
+    },
+    {
+      "path": "learn/python-functions-classes/02-advanced/examples/02_dunder_protocols.py",
+      "ext": ".py",
+      "bytes": 2023,
+      "lines": 73
+    },
+    {
+      "path": "learn/python-functions-classes/02-advanced/examples/03_inheritance_mro.py",
+      "ext": ".py",
+      "bytes": 1863,
+      "lines": 71
+    },
+    {
+      "path": "learn/python-functions-classes/02-advanced/examples/04_dataclasses.py",
+      "ext": ".py",
+      "bytes": 1657,
+      "lines": 55
+    },
+    {
+      "path": "learn/python-functions-classes/02-advanced/examples/05_closures_and_decorators.py",
+      "ext": ".py",
+      "bytes": 1575,
+      "lines": 65
+    },
+    {
+      "path": "learn/python-functions-classes/02-advanced/examples/06_call_and_memory_cost.py",
+      "ext": ".py",
+      "bytes": 1578,
+      "lines": 61
+    },
+    {
+      "path": "learn/python-functions-classes/02-advanced/examples/07_context_managers.py",
+      "ext": ".py",
+      "bytes": 1999,
+      "lines": 77
+    },
+    {
+      "path": "learn/python-functions-classes/02-advanced/exercises/README.md",
+      "ext": ".md",
+      "bytes": 2191,
+      "lines": 34
+    },
+    {
+      "path": "learn/python-functions-classes/02-advanced/solutions/01_distance.py",
+      "ext": ".py",
+      "bytes": 962,
+      "lines": 40
+    },
+    {
+      "path": "learn/python-functions-classes/02-advanced/solutions/02_mro.py",
+      "ext": ".py",
+      "bytes": 829,
+      "lines": 34
+    },
+    {
+      "path": "learn/python-functions-classes/02-advanced/solutions/03_job.py",
+      "ext": ".py",
+      "bytes": 920,
+      "lines": 38
+    },
+    {
+      "path": "learn/python-functions-classes/02-advanced/solutions/04_count_calls.py",
+      "ext": ".py",
+      "bytes": 844,
+      "lines": 39
+    },
+    {
+      "path": "learn/python-functions-classes/03-real-time-usage/README.md",
+      "ext": ".md",
+      "bytes": 5608,
+      "lines": 94
+    },
+    {
+      "path": "learn/python-functions-classes/03-real-time-usage/runbook.md",
+      "ext": ".md",
+      "bytes": 4503,
+      "lines": 86
+    },
+    {
+      "path": "learn/python-functions-classes/03-real-time-usage/examples/01_order_pricing.py",
+      "ext": ".py",
+      "bytes": 2991,
+      "lines": 101
+    },
+    {
+      "path": "learn/python-functions-classes/03-real-time-usage/examples/02_retry_and_logging.py",
+      "ext": ".py",
+      "bytes": 2515,
+      "lines": 87
+    },
+    {
+      "path": "learn/python-functions-classes/03-real-time-usage/examples/03_plugin_registry.py",
+      "ext": ".py",
+      "bytes": 3288,
+      "lines": 103
+    },
+    {
+      "path": "learn/python-functions-classes/diagrams/method-call-flow.html",
+      "ext": ".html",
+      "bytes": 6909,
+      "lines": 147
+    },
+    {
+      "path": "learn/python-functions-classes/diagrams/method-call-flow.mmd",
+      "ext": ".mmd",
+      "bytes": 216,
+      "lines": 5
+    },
+    {
+      "path": "learn/python-strings/PROS_CONS.md",
+      "ext": ".md",
+      "bytes": 4704,
+      "lines": 63
+    },
+    {
+      "path": "learn/python-strings/README.md",
+      "ext": ".md",
+      "bytes": 3976,
+      "lines": 83
+    },
+    {
+      "path": "learn/python-strings/01-basic/README.md",
+      "ext": ".md",
+      "bytes": 3618,
+      "lines": 78
+    },
+    {
+      "path": "learn/python-strings/01-basic/examples/01_literals_and_indexing.py",
+      "ext": ".py",
+      "bytes": 464,
+      "lines": 19
+    },
+    {
+      "path": "learn/python-strings/01-basic/examples/02_search_and_test.py",
+      "ext": ".py",
+      "bytes": 689,
+      "lines": 21
+    },
+    {
+      "path": "learn/python-strings/01-basic/examples/03_transform.py",
+      "ext": ".py",
+      "bytes": 476,
+      "lines": 14
+    },
+    {
+      "path": "learn/python-strings/01-basic/examples/04_split_and_join.py",
+      "ext": ".py",
+      "bytes": 447,
+      "lines": 11
+    },
+    {
+      "path": "learn/python-strings/01-basic/examples/05_formatting.py",
+      "ext": ".py",
+      "bytes": 343,
+      "lines": 13
+    },
+    {
+      "path": "learn/python-strings/01-basic/examples/06_iterate_and_build.py",
+      "ext": ".py",
+      "bytes": 474,
+      "lines": 16
+    },
+    {
+      "path": "learn/python-strings/01-basic/exercises/README.md",
+      "ext": ".md",
+      "bytes": 1854,
+      "lines": 34
+    },
+    {
+      "path": "learn/python-strings/01-basic/solutions/01_clean_input.py",
+      "ext": ".py",
+      "bytes": 404,
+      "lines": 15
+    },
+    {
+      "path": "learn/python-strings/01-basic/solutions/02_parse_pairs.py",
+      "ext": ".py",
+      "bytes": 514,
+      "lines": 16
+    },
+    {
+      "path": "learn/python-strings/01-basic/solutions/03_receipt_table.py",
+      "ext": ".py",
+      "bytes": 273,
+      "lines": 9
+    },
+    {
+      "path": "learn/python-strings/01-basic/solutions/04_palindrome.py",
+      "ext": ".py",
+      "bytes": 413,
+      "lines": 11
+    },
+    {
+      "path": "learn/python-strings/02-advanced/README.md",
+      "ext": ".md",
+      "bytes": 5950,
+      "lines": 110
+    },
+    {
+      "path": "learn/python-strings/02-advanced/examples/01_unicode_model.py",
+      "ext": ".py",
+      "bytes": 997,
+      "lines": 25
+    },
+    {
+      "path": "learn/python-strings/02-advanced/examples/02_encode_decode.py",
+      "ext": ".py",
+      "bytes": 658,
+      "lines": 20
+    },
+    {
+      "path": "learn/python-strings/02-advanced/examples/03_case_and_normalization.py",
+      "ext": ".py",
+      "bytes": 776,
+      "lines": 24
+    },
+    {
+      "path": "learn/python-strings/02-advanced/examples/04_performance.py",
+      "ext": ".py",
+      "bytes": 1030,
+      "lines": 49
+    },
+    {
+      "path": "learn/python-strings/02-advanced/examples/05_regex.py",
+      "ext": ".py",
+      "bytes": 557,
+      "lines": 17
+    },
+    {
+      "path": "learn/python-strings/02-advanced/examples/06_graphemes.py",
+      "ext": ".py",
+      "bytes": 3336,
+      "lines": 85
+    },
+    {
+      "path": "learn/python-strings/02-advanced/exercises/README.md",
+      "ext": ".md",
+      "bytes": 1716,
+      "lines": 47
+    },
+    {
+      "path": "learn/python-strings/02-advanced/solutions/01_safe_decode.py",
+      "ext": ".py",
+      "bytes": 382,
+      "lines": 12
+    },
+    {
+      "path": "learn/python-strings/02-advanced/solutions/02_unicode_search.py",
+      "ext": ".py",
+      "bytes": 483,
+      "lines": 17
+    },
+    {
+      "path": "learn/python-strings/02-advanced/solutions/03_slugify.py",
+      "ext": ".py",
+      "bytes": 750,
+      "lines": 22
+    },
+    {
+      "path": "learn/python-strings/03-real-time-usage/README.md",
+      "ext": ".md",
+      "bytes": 5898,
+      "lines": 97
+    },
+    {
+      "path": "learn/python-strings/03-real-time-usage/runbook.md",
+      "ext": ".md",
+      "bytes": 5758,
+      "lines": 113
+    },
+    {
+      "path": "learn/python-strings/03-real-time-usage/examples/01_log_ingest.py",
+      "ext": ".py",
+      "bytes": 1375,
+      "lines": 54
+    },
+    {
+      "path": "learn/python-strings/03-real-time-usage/examples/02_search_keys.py",
+      "ext": ".py",
+      "bytes": 776,
+      "lines": 27
+    },
+    {
+      "path": "learn/python-strings/03-real-time-usage/examples/03_throughput.py",
+      "ext": ".py",
+      "bytes": 832,
+      "lines": 38
+    },
+    {
+      "path": "learn/python-strings/03-real-time-usage/examples/04_emoji_truncation.py",
+      "ext": ".py",
+      "bytes": 4684,
+      "lines": 131
+    },
+    {
+      "path": "learn/python-strings/diagrams/encode-decode.html",
+      "ext": ".html",
+      "bytes": 6774,
+      "lines": 147
+    },
+    {
+      "path": "learn/python-strings/diagrams/encode-decode.mmd",
+      "ext": ".mmd",
+      "bytes": 280,
+      "lines": 5
+    },
+    {
+      "path": "scripts/check.py",
+      "ext": ".py",
+      "bytes": 15281,
+      "lines": 362
+    },
+    {
+      "path": "scripts/check_links.py",
+      "ext": ".py",
+      "bytes": 7858,
+      "lines": 213
+    }
+  ]
+}

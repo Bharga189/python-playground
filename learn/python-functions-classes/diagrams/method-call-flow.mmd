@@ -1,0 +1,5 @@
+flowchart LR
+  A["Caller: obj.method(arg)"] -->|"lookup"| B["Attribute lookup: instance -> class -> MRO"]
+  B -->|"function + self"| C["Bound method"]
+  C -->|"call"| D["Frame: self, args"]
+  D -->|"return value"| A
