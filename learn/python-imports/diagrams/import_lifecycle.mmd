@@ -1,0 +1,25 @@
+flowchart TD
+    A[import statement] --> B{Module in sys.modules?}
+    B -- Yes --> C[Return cached module]
+    B -- No --> D[Search sys.path]
+    D --> E{Found .py file?}
+    E -- Yes --> F[Compile & execute module]
+    E -- No --> G{Found .pyc?}
+    G -- Yes --> H[Load bytecode]
+    G -- No --> I[ModuleNotFoundError]
+    F --> J[Store in sys.modules]
+    H --> J
+    J --> K[Return module object]
+    C --> K
+    
+    style A fill:#e3f2fd,stroke:#1976d2,stroke-width:2px
+    style B fill:#fff3e0,stroke:#f57c00,stroke-width:2px
+    style C fill:#e8f5e9,stroke:#388e3c,stroke-width:2px
+    style D fill:#e3f2fd,stroke:#1976d2,stroke-width:2px
+    style E fill:#fff3e0,stroke:#f57c00,stroke-width:2px
+    style F fill:#e8f5e9,stroke:#388e3c,stroke-width:2px
+    style G fill:#fff3e0,stroke:#f57c00,stroke-width:2px
+    style H fill:#e8f5e9,stroke:#388e3c,stroke-width:2px
+    style I fill:#f3e5f5,stroke:#8e24aa,stroke-width:2px
+    style J fill:#f3e5f5,stroke:#8e24aa,stroke-width:2px
+    style K fill:#e3f2fd,stroke:#1976d2,stroke-width:2px

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Python Thread Lifecycle Diagram</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 900px; margin: 20px; }
+        .legend { background: #f5f5f5; padding: 10px; margin: 20px 0; }
+        .step { margin: 10px 0; padding: 10px; background: #e3f2fd; }
+        .node { display: inline-block; width: 150px; min-height: 40px; padding: 8px; 
+                margin: 4px; border: 1px solid #ccc; border-radius: 4px; }
+        .edge { color: #666; font-size: 0.8em; }
+        @media (prefers-reduced-motion: reduce) {
+            .node { transition: none; }
+        }
+    </style>
+</head>
+<body>
+    <h1>Python Thread Lifecycle</h1>
+    
+    <div class="legend">
+        <strong>Legend:</strong>
+        <div class="node" style="background:#e3f2fd; border-color:#1976d2;">A: Create Thread</div>
+        <div class="node" style="background:#e3f2fd; border-color:#1976d2;">B: Start Thread</div>
+        <div class="node" style="background:#e8f5e9; border-color:#388e3c;">C: Thread Runs</div>
+        <div class="node" style="background:#fff3e0; border-color:#f57c00;">D: Check Condition</div>
+        <div class="node" style="background:#e8f5e9; border-color:#388e3c;">E: Graceful Exit</div>
+        <div class="node" style="background:#e8f5e9; border-color:#388e3c;">F: Join Main</div>
+        <div class="node" style="background:#f3e5f5; border-color:#8e24aa;">G: Thread Terminated</div>
+        <div class="node" style="background:#f3e5f5; border-color:#8e24aa;">H: Active Count Decrements</div>
+        <div class="node" style="background:#f3e5f5; border-color:#8e24aa;">I: More Threads?</div>
+        <div class="node" style="background:#e3f2fd; border-color:#1976d2;">J: Program Can Exit</div>
+    </div>
+    
+    <div class="step"><strong>Step 1:</strong> Create a Thread with target=function</div>
+    <div class="step"><strong>Step 2:</strong> Start the thread with .start()</div>
+    <div class="step"><strong>Step 3:</strong> Thread enters run() method and executes target</div>
+    <div class="step"><strong>Step 4:</strong> Thread checks conditions (locks, events, completion)</div>
+    <div class="step"><strong>Step 5:</strong> If shutdown requested → graceful exit; if task complete → join()</div>
+    <div class="step"><strong>Step 6:</strong> join() waits for thread to finish; active_count() decrements</div>
+    <div class="step"><strong>Step 7:</strong> Program can exit when no daemon threads remain</div>
+    
+    <p>Note: This is a self-contained HTML diagram with no CDN or runtime dependencies.</p>
+</body>
+</html>

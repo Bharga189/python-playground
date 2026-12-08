@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Python Import Lifecycle Diagram</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 900px; margin: 20px; }
+        .legend { background: #f5f5f5; padding: 10px; margin: 20px 0; }
+        .step { margin: 10px 0; padding: 10px; background: #e3f2fd; }
+        .node { display: inline-block; width: 180px; min-height: 40px; padding: 8px; 
+                margin: 4px; border: 1px solid #ccc; border-radius: 4px; }
+        .edge { color: #666; font-size: 0.8em; }
+        @media (prefers-reduced-motion: reduce) {
+            .node { transition: none; }
+        }
+    </style>
+</head>
+<body>
+    <h1>Python Import Lifecycle</h1>
+    
+    <div class="legend">
+        <strong>Legend:</strong>
+        <div class="node" style="background:#e3f2fd; border-color:#1976d2;">A: import statement</div>
+        <div class="node" style="background:#fff3e0; border-color:#f57c00;">B: Module in sys.modules?</div>
+        <div class="node" style="background:#e8f5e9; border-color:#388e3c;">C: Return cached module</div>
+        <div class="node" style="background:#e3f2fd; border-color:#1976d2;">D: Search sys.path</div>
+        <div class="node" style="background:#fff3e0; border-color:#f57c00;">E: Found .py file?</div>
+        <div class="node" style="background:#e8f5e9; border-color:#388e3c;">F: Compile & execute module</div>
+        <div class="node" style="background:#fff3e0; border-color:#f57c00;">G: Found .pyc?</div>
+        <div class="node" style="background:#e8f5e9; border-color:#388e3c;">H: Load bytecode</div>
+        <div class="node" style="background:#f3e5f5; border-color:#8e24aa;">I: ModuleNotFoundError</div>
+        <div class="node" style="background:#f3e5f5; border-color:#8e24aa;">J: Store in sys.modules</div>
+        <div class="node" style="background:#e3f2fd; border-color:#1976d2;">K: Return module object</div>
+    </div>
+    
+    <div class="step"><strong>Step 1:</strong> Python encounters an `import` statement</div>
+    <div class="step"><strong>Step 2:</strong> Check if module is already in `sys.modules` cache</div>
+    <div class="step"><strong>Step 3:</strong> If yes → return cached module (fast path)</div>
+    <div class="step"><strong>Step 4:</strong> If no → search `sys.path` for the module file</div>
+    <div class="step"><strong>Step 5:</strong> If .py file found → compile and execute it</div>
+    <div class="step"><strong>Step 6:</strong> If .py file not found → check for .pyc bytecode file</div>
+    <div class="step"><strong>Step 7:</strong> If .pyc found → load compiled bytecode</div>
+    <div class="step"><strong>Step 8:</strong> If neither found → raise ModuleNotFoundError</div>
+    <div class="step"><strong>Step 9:</strong> Store the newly created module in `sys.modules`</div>
+    <div class="step"><strong>Step 10:</strong> Return the module object to the caller</div>
+    
+    <p>Note: This is a self-contained HTML diagram with no CDN or runtime dependencies.</p>
+</body>
+</html>
